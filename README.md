@@ -1,8 +1,8 @@
 # CAM AUTO
 
-Socle frontend bilingue pour un hébergement mutualisé OVH. Le projet utilise React, TypeScript strict, Vite, Tailwind CSS, React Router, Lucide React et i18next.
+Site bilingue de CAM AUTO, avec les catalogues de vente et de location, le dépôt-vente, la recherche personnalisée et le contact. Le site public utilise React, TypeScript strict, Vite et Tailwind CSS. Les traductions sont disponibles en français et en portugais du Portugal.
 
-Le backend PHP/MySQL se trouve dans [backend](backend/README.md). Sa mise en service et son raccordement au frontend sont indépendants du build Vite.
+Le backend PHP/MySQL fournit les catalogues, l’enregistrement des demandes et l’API d’administration. Sa mise en service et son raccordement au frontend sont indépendants du build Vite. Consulter la [documentation du backend](backend/README.md) et le [contrat OpenAPI](backend/docs/openapi.json).
 
 ## Démarrage
 
@@ -17,6 +17,17 @@ npm run preview
 
 Sous PowerShell, utiliser `npm.cmd` si la politique d’exécution bloque `npm.ps1`. Le build inclut la vérification TypeScript. `npm run preview` sert la compilation localement avec Vite. Les règles Apache s’exécutent sur Apache.
 
+## Builds de déploiement
+
+| Destination | Commande | Contenu à transférer |
+| --- | --- | --- |
+| Plesk, sous `/camauto/` | `npm run build:plesk` | `dist-plesk/` dans `httpdocs/camauto/` |
+| OVH, à la racine du domaine | `npm run build` | `dist/` dans le dossier web du domaine |
+
+Transférer le **contenu** du dossier de build, y compris le fichier caché `.htaccess`. Le build Plesk peut être vérifié localement avec `npm run preview -- --mode plesk`, puis en ouvrant l’URL affichée sous `/camauto/`.
+
+Les deux builds servent le frontend statique. La configuration privée de PHP, les dépendances serveur, la base de données et les pièces reçues par les formulaires suivent la procédure du [backend](backend/README.md).
+
 ## Architecture
 
 - `src/App.tsx` assemble le layout et les routes React Router. Les pages secondaires sont chargées à la demande.
@@ -29,7 +40,7 @@ Sous PowerShell, utiliser `npm.cmd` si la politique d’exécution bloque `npm.p
 
 En développement, ouvrir `/design-system` pour voir les tokens, la typographie et les composants sur des exemples fictifs. L’entrée et ses exemples sont éliminés du build de production.
 
-Les couleurs, tailles, espacements et transitions sont définis dans `src/styles/tokens.css`. Les couleurs sémantiques sont également exposées aux utilitaires Tailwind. `global.css` couvre la structure publique et `components.css` les primitives partagées. Les piles typographiques privilégient Manrope et Inter lorsqu’elles sont installées localement. Les composants de formulaires restent des contrôles natifs. Les composants de catalogue acceptent les identifiants de catégories existants.
+Les couleurs, tailles, espacements et transitions sont définis dans `src/styles/tokens.css`. Les couleurs sémantiques sont également exposées aux utilitaires Tailwind. `global.css` couvre la structure publique et `components.css` les primitives partagées. Instrument Sans est hébergée localement au format WOFF2 variable. Les composants de formulaires restent des contrôles natifs. Les composants de catalogue acceptent les identifiants de catégories existants.
 
 ## Médias
 
