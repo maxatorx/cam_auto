@@ -1,0 +1,135 @@
+.consignment h1, .consignment h2, .consignment h3 { text-wrap: balance; }
+.consignment h2, .consignment h3 { margin-bottom: .75rem; }
+.consignment p { margin-bottom: .75rem; }
+.consignment :is(p, dd):last-child { margin-bottom: 0; }
+.consignment-hero {
+  background: var(--theme-dark);
+  color: var(--theme-primary-foreground);
+  padding-bottom: clamp(2.5rem, 6vw, 5rem);
+  --theme-focus: var(--theme-accent);
+}
+.consignment-hero .breadcrumb li { color: var(--theme-muted-on-dark); }
+.consignment-hero .breadcrumb { padding-bottom: clamp(1.25rem, 3vw, 2.5rem); }
+.consignment-hero-grid, .consignment-editorial, .consignment-form-layout { display: grid; gap: clamp(1.5rem, 5vw, 5rem); align-items: start; }
+.consignment-hero-grid { align-items: center; }
+.consignment-hero h1 {
+  font-size: var(--size-hero-editorial);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
+  margin-bottom: 1.25rem;
+}
+.consignment-hero h1 span { color: var(--theme-accent); display: block; }
+.consignment-lead { font-size: var(--size-lead); line-height: 1.55; }
+.consignment-hero .consignment-lead { max-width: 46ch; color: var(--theme-muted-on-dark); margin-bottom: 1.5rem; }
+.consignment .consignment-gold { background: var(--theme-accent); color: var(--theme-dark); border-color: transparent; }
+.consignment .consignment-gold:hover { background: color-mix(in srgb, var(--theme-accent) 84%, white); }
+.consignment-hero-media { background: var(--theme-primary); border-radius: var(--radius-md); overflow: hidden; }
+.consignment-section { padding-block: clamp(2.75rem, 5vw, 4.5rem); background: var(--theme-surface); }
+.consignment-editorial > div:first-child p { max-width: 56ch; }
+.consignment-benefits { padding-inline-start: clamp(0rem, 2vw, 1.5rem); }
+.consignment-benefits > div { padding-block: .55rem; }
+.consignment-benefits h4 { font-size: 1rem; margin-bottom: .35rem; }
+.consignment-benefits p, .consignment-journey p, .consignment-faq details p { color: var(--theme-muted); }
+.consignment-journey { background: color-mix(in srgb, var(--theme-primary) 6%, var(--theme-surface)); }
+.consignment-journey__layout { display: grid; gap: clamp(1.25rem, 4vw, 4rem); }
+.consignment-journey h2 { margin: 0; color: var(--theme-primary); }
+.consignment-journey ol { display: grid; gap: 1.35rem clamp(1.5rem, 4vw, 3.5rem); list-style: none; }
+.consignment-journey h3 { font-size: var(--size-h4); margin-bottom: .35rem; text-wrap: wrap; }
+.consignment-journey li p { max-width: 39ch; }
+.consignment-form-section { background: var(--theme-background); scroll-margin-top: calc(var(--header-height) + 1rem); }
+.consignment-phone { display: inline-flex; min-height: var(--target-size); align-items: center; gap: .55rem; color: var(--theme-primary); font-weight: 720; }
+.consignment-phone svg { color: var(--theme-accent); }
+.consignment-form-eyebrow { font-size: var(--size-caption); color: var(--theme-secondary); text-transform: uppercase; letter-spacing: .13em; font-weight: 720; }
+.consignment-form-tip { border-inline-start: 2px solid var(--theme-accent); padding: .6rem .75rem; margin-block: 1rem .5rem; color: var(--theme-muted); font-size: var(--size-small); }
+.consignment-form-tip p, .consignment-step, .consignment-file-list li { animation: consignment-enter 180ms ease-out; }
+@keyframes consignment-enter { from { opacity: 0; transform: translateY(3px); } }
+.consignment-panel {
+  min-width: 0; background: var(--theme-surface); border: 1px solid var(--theme-border);
+  border-top: 3px solid var(--theme-accent); border-radius: var(--radius-md); padding: clamp(1rem, 3vw, 2.5rem);
+}
+.consignment-fields, .consignment-media-fields { display: grid; gap: 1rem; margin-top: 1.25rem; }
+.consignment-step, .consignment-choice { min-width: 0; }
+.consignment-choice { grid-column: 1 / -1; }
+.consignment-choice > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; margin-block-start: .45rem; }
+.consignment-choice label {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; position: relative; font-size: var(--size-small);
+  min-height: var(--target-size); padding: .6rem; border: 1px solid var(--theme-control-border); border-radius: var(--radius-sm);
+  cursor: pointer; color: var(--theme-primary); transition: background-color 180ms, border-color 180ms;
+}
+.consignment-choice label:hover { background: var(--theme-background); }
+.consignment-choice label:has(input:checked) { background: color-mix(in srgb, var(--theme-accent) 15%, var(--theme-surface)); border-color: var(--theme-warning); }
+.consignment-choice label:has(input:focus-visible) { outline: 2px solid var(--theme-focus); outline-offset: 2px; }
+.consignment-choice input { width: .9rem; height: .9rem; flex: none; accent-color: var(--theme-accent); }
+.consignment-choice label > span { flex: 1 1 4.5rem; }
+.consignment-choice__check { flex: none; visibility: hidden; }
+.consignment-choice label:has(input:checked) .consignment-choice__check { visibility: visible; }
+.consignment-choice--category label { min-height: 4.25rem; }
+.consignment-fields .field, .consignment-media-fields .field { min-width: 0; }
+.consignment-panel :is(input, select, textarea, h3) { scroll-margin-block: calc(var(--header-height) + 1rem) 2rem; }
+.consignment-panel .control { min-height: 3.125rem; transition: border-color 180ms, background-color 180ms; }
+.consignment-panel .control:not([data-state="error"]):is(:focus, :hover) { border-color: var(--theme-secondary); }
+.consignment-unit { position: relative; }
+.consignment-unit input { padding-inline-end: 3rem; }
+.consignment-unit > span { position: absolute; inset-inline-end: .85rem; top: 50%; transform: translateY(-50%); pointer-events: none; color: var(--theme-muted); }
+.consignment-panel textarea { min-height: 6rem; }
+.consignment-attachments { min-width: 0; }
+.consignment-drop {
+  display: grid; gap: .65rem; padding: 1rem; border: 1px dashed var(--theme-control-border);
+  background: var(--theme-background); color: var(--theme-primary); border-radius: var(--radius-sm);
+}
+.consignment-drop:focus-within { border-color: var(--theme-primary); }
+.consignment-drop { transition: background-color var(--motion-feedback), border-color var(--motion-feedback); }
+.consignment-drop[data-dragging="true"] { border-color: var(--theme-primary); background: color-mix(in srgb, var(--theme-accent) 15%, var(--theme-surface)); }
+.consignment-drop input { padding: .3rem; font-size: var(--size-small); }
+.consignment-drop input::file-selector-button { cursor: pointer; min-height: var(--target-size); padding: .4rem .65rem; margin-right: .4rem; background: var(--theme-primary); color: var(--theme-primary-foreground); border: 0; border-radius: var(--radius-sm); }
+.consignment-file-list { margin-top: .5rem; }
+.consignment-file-list li {
+  display: flex; align-items: center; gap: .6rem; padding-block: .35rem; border-bottom: 1px solid var(--theme-border);
+}
+.consignment-file-list img { flex: none; width: 3rem; height: 2.5rem; object-fit: cover; border-radius: var(--radius-sm); }
+.consignment-file-list span { flex: 1; overflow-wrap: anywhere; }
+.consignment-file-list--photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+.consignment-file-list--photos li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .25rem; padding-block: 0 .25rem; min-width: 0; }
+.consignment-file-list--photos img { grid-column: 1 / -1; width: 100%; height: auto; aspect-ratio: 4 / 3; background: var(--theme-background); }
+.consignment-file-list--photos span { font-size: var(--size-caption); }
+.consignment-attachments .field-error { overflow-wrap: anywhere; }
+.consignment-form-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.5rem; }
+.consignment-form-actions .consignment-next { margin-left: auto; }
+.consignment-form-actions .button { min-height: 3.125rem; transition-duration: 200ms; }
+.consignment-reviews { margin-block-start: 1.25rem; border-top: 1px solid var(--theme-border); }
+.consignment-reviews summary { display: flex; justify-content: space-between; align-items: center; gap: .6rem; cursor: pointer; min-height: var(--target-size); font-weight: 650; color: var(--theme-primary); }
+.consignment-reviews summary::-webkit-details-marker { display: none; }
+.consignment-reviews[open] summary svg { transform: rotate(180deg); }
+.consignment-review { padding-block: .75rem; border-top: 1px solid var(--theme-border); }
+.consignment-review > div { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+.consignment-review dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin-top: .45rem; }
+.consignment-review dt { color: var(--theme-muted); font-size: var(--size-small); }
+.consignment-review dd { margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; }
+.consignment-faq details { border-bottom: 1px solid var(--theme-border); }
+.consignment-faq details:first-child { border-top: 1px solid var(--theme-border); }
+.consignment-faq summary { cursor: pointer; min-height: var(--target-size); display: flex; justify-content: space-between; align-items: center; gap: .75rem; padding-block: .85rem; font-weight: 650; }
+.consignment-faq summary::-webkit-details-marker { display: none; }
+.consignment-faq summary svg { flex: none; transition: transform var(--duration-fast); color: var(--theme-secondary); }
+.consignment-faq details[open] summary svg { transform: rotate(180deg); }
+.consignment-faq details p { padding-bottom: 1rem; }
+
+@media (min-width: 40rem) {
+  .consignment-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .consignment-choice--category > div, .consignment-choice--condition > div { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .consignment-file-list--photos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 48rem) {
+  .consignment-hero-grid { grid-template-columns: minmax(0, 1.09fr) minmax(0, 1fr); gap: clamp(1.75rem, 4vw, 4rem); }
+  .consignment-editorial { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .consignment-journey ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 62rem) {
+  .consignment-journey__layout { grid-template-columns: minmax(0, .65fr) minmax(0, 1.7fr); }
+  .consignment-form-layout { grid-template-columns: minmax(0, .65fr) minmax(0, 1.7fr); }
+  .consignment-form-editorial { position: sticky; top: calc(var(--header-height) + 1.25rem); }
+}
+@media (max-width: 39.99rem) {
+  .consignment-form-actions .consignment-next { flex: 1 1 100%; }
+}
+
+.consignment-hero-grid--text { grid-template-columns: minmax(0, 1fr); } .consignment-hero-grid--text h1 { max-width: 23ch; }

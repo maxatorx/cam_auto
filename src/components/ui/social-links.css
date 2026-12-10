@@ -1,0 +1,17 @@
+﻿.social-links { display: flex; align-items: center; gap: 12px; margin-block-start: .75rem; }
+.social-links .social-links__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid color-mix(in srgb, var(--theme-accent) 72%, transparent);
+  border-radius: 50%;
+  color: var(--theme-accent);
+  transition: background-color 200ms, color 200ms, border-color 200ms;
+}
+.social-links a.social-links__icon:hover {
+  background-color: var(--theme-accent);
+  border-color: var(--theme-accent);
+  color: var(--theme-dark);
+}

@@ -1,0 +1,64 @@
+:root {
+  --motion-feedback: 180ms;
+  --motion-panel: 240ms;
+  --motion-reveal: 430ms;
+}
+
+.button { transition: background-color var(--motion-feedback) var(--ease-ui), color var(--motion-feedback), border-color var(--motion-feedback), transform var(--motion-feedback) var(--ease-ui); }
+.choice input { transition: background-color var(--motion-feedback), border-color var(--motion-feedback); }
+.field-error { animation: feedback-in var(--motion-feedback) var(--ease-ui); }
+@keyframes feedback-in { from { opacity: .6; transform: translateY(-2px); } }
+
+[data-revealed="editorial"] { animation: editorial-in var(--motion-reveal) var(--ease-ui); }
+[data-revealed="media"] { animation: media-in 550ms var(--ease-ui); }
+@keyframes editorial-in { from { opacity: .68; transform: translateY(.6rem); } }
+@keyframes media-in { from { opacity: .66; clip-path: inset(0 3% 0 0); } }
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal="vehicle"][data-reveal-pending]:not([data-revealed], :focus-within) > .vehicle-card { opacity: 0; }
+  [data-revealed="vehicle"]:not(:focus-within) > .vehicle-card { animation: vehicle-in 680ms ease-out; }
+}
+@keyframes vehicle-in {
+  0% { opacity: 0; transform: translate(clamp(-3rem, -4vw, -1rem), 3.5rem); }
+  65% { opacity: 1; transform: translate(0, -.45rem); }
+  84% { transform: translateY(.1rem); }
+  100% { transform: none; }
+}
+
+html:has(.motion-dialog:modal) { overflow: hidden; }
+.motion-dialog::backdrop { background: rgb(7 20 14 / .64); }
+@supports (transition-behavior: allow-discrete) {
+  .motion-dialog {
+    transition: opacity var(--motion-panel) var(--ease-ui), transform var(--motion-panel) var(--ease-ui),
+      display var(--motion-panel) allow-discrete, overlay var(--motion-panel) allow-discrete;
+  }
+  .motion-dialog:not([open]) { opacity: 0; transform: translateY(var(--dialog-offset, .5rem)); pointer-events: none; }
+  .motion-dialog::backdrop {
+    transition: background-color var(--motion-panel) var(--ease-ui), display var(--motion-panel) allow-discrete, overlay var(--motion-panel) allow-discrete;
+  }
+  .motion-dialog:not([open])::backdrop { background-color: transparent; }
+  @starting-style {
+    .motion-dialog:modal { opacity: 0; transform: translateY(var(--dialog-offset, .5rem)); }
+    .motion-dialog:modal::backdrop { background-color: transparent; }
+  }
+}
+
+.faq-items summary { -webkit-user-select: none; user-select: none; }
+.faq-items summary svg { transition: transform var(--motion-feedback) var(--ease-ui); }
+.faq-items details[open] summary svg { transform: rotate(180deg); }
+@supports (interpolate-size: allow-keywords) and selector(details::details-content) {
+  :is(.faq-items details, .consignment-reviews, .search-review, .search-expand)::details-content {
+    interpolate-size: allow-keywords;
+    block-size: 0;
+    overflow: clip;
+    opacity: .6;
+    transition: block-size var(--motion-panel) var(--ease-ui), opacity var(--motion-panel), content-visibility var(--motion-panel) allow-discrete;
+  }
+  :is(.faq-items details, .consignment-reviews, .search-review, .search-expand)[open]::details-content {
+    block-size: auto;
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .motion-dialog::backdrop { transition: none !important; }
+  :is(.faq-items details, .consignment-reviews, .search-review, .search-expand)::details-content { transition: none !important; }
+}

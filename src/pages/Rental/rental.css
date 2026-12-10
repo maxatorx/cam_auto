@@ -1,0 +1,12 @@
+.rental-catalogue .page-intro { background: var(--theme-dark); color: var(--theme-primary-foreground); --local-focus: var(--theme-accent); }
+.rental-catalogue .page-intro .page-description, .rental-catalogue .page-intro .breadcrumb li { color: var(--theme-muted-on-dark); }
+.rental-catalogue .sales-intro__action a:not(.button) { color: var(--theme-primary-foreground); }
+.rental-catalogue .sales-intro__action .button { background: var(--theme-accent); color: var(--theme-foreground); text-decoration: none; }
+.rental-catalogue .sales-intro__action .button:hover { background: color-mix(in srgb, var(--theme-accent) 78%, white); }
+.rental-process { margin-top: clamp(2rem, 5vw, 4rem); padding: clamp(1.25rem, 4vw, 3rem); background: var(--theme-surface); }
+.rental-process h2 { font-size: var(--size-h3); margin-bottom: 1rem; }
+.rental-process ol { display: grid; gap: 1.25rem 2.5rem; list-style: decimal-leading-zero; padding-inline-start: 1.75rem; }
+.rental-process li { min-width: 0; }
+.rental-process li::marker { color: var(--theme-primary); font-variant-numeric: tabular-nums; }
+.rental-process p { color: var(--theme-muted); font-size: var(--size-small); margin-top: .25rem; }
+@media (min-width: 45rem) { .rental-process ol { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

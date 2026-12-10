@@ -1,0 +1,11 @@
+{
+  "name": "cam-auto/backend",
+  "description": "API CAM AUTO",
+  "require": {
+    "php": "^8.3",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*",
+    "ext-fileinfo": "*",
+    "phpmailer/phpmailer": "^7.0"
+  }
+}

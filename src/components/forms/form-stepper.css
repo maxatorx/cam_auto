@@ -1,0 +1,23 @@
+.form-stepper { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); margin-bottom: 1.65rem; }
+.form-stepper li { position: relative; min-width: 0; text-align: center; }
+.form-stepper li:not(:last-child)::after {
+  content: ''; position: absolute; z-index: 0; height: 1px; top: 1.1rem;
+  left: calc(50% + 1.1rem); width: calc(100% - 2.2rem); background: var(--theme-control-border);
+  transition: background-color 180ms; pointer-events: none;
+}
+.form-stepper li[data-done="true"]::after { background: var(--theme-accent); }
+.form-stepper :is(button, .form-stepper__item) {
+  position: relative; z-index: 1; display: grid; justify-items: center; align-content: start; gap: .45rem;
+  width: 100%; min-height: var(--target-size); font-size: var(--size-caption); padding-inline: .2rem;
+}
+.form-stepper button { cursor: pointer; color: var(--theme-primary); }
+.form-stepper button:disabled { cursor: default; }
+.form-stepper button:hover:not(:disabled) > span:last-child { text-decoration: underline; }
+.form-stepper__marker {
+  display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border: 1px solid var(--theme-control-border);
+  border-radius: 50%; color: var(--theme-foreground); background: var(--theme-surface);
+  transition: background-color 180ms, color 180ms, border-color 180ms;
+}
+.form-stepper [data-done="true"] .form-stepper__marker { background: var(--theme-primary); color: var(--theme-primary-foreground); border-color: var(--theme-primary); }
+.form-stepper [aria-current] { color: var(--theme-primary); font-weight: 720; }
+.form-stepper [aria-current] .form-stepper__marker { background: var(--theme-accent); color: var(--theme-dark); border-color: var(--theme-accent); }

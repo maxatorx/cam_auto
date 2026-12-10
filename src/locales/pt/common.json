@@ -1,0 +1,973 @@
+{
+  "legalPrivacy": {
+    "requests": "Pedidos dirigidos à CAM AUTO",
+    "description": "Os formulários pedem dados de contacto e, consoante o pedido, informações sobre um veículo ou sobre a sua pesquisa. Estes dados são utilizados para tratar o seu pedido.",
+    "details": "A política completa está em preparação. Para questões sobre os seus dados, pode contactar a CAM AUTO através da página Contacto."
+  },
+  "contactPage": {
+    "eyebrow": "Contacto — França e Portugal",
+    "title": "Vamos falar do seu projeto.",
+    "description": "Tem uma pergunta, um veículo em mente ou um projeto profissional? A CAM AUTO ajuda-o a dar os próximos passos.",
+    "directions": "Ver o itinerário",
+    "messagePlaceholder": "Descreva o que procura ou coloque a sua questão.",
+    "messageCount": "{{current}} / {{max}} caracteres",
+    "send": "Enviar a minha mensagem",
+    "unavailable": "O envio online está temporariamente indisponível. Pode contactar-nos diretamente através do {{phone}}.",
+    "dismiss": "Fechar a notificação"
+  },
+  "privacyNotice": {
+    "message": "As informações recolhidas são utilizadas para tratar o seu pedido. Para saber mais sobre o tratamento dos seus dados pessoais e os seus direitos, consulte a nossa <policy>política de privacidade</policy>.",
+    "acknowledgement": "Declaro que tomei conhecimento da política de privacidade da CAM AUTO.",
+    "linkLabel": "Política de privacidade (novo separador)"
+  },
+  "vehicleSearch": {
+    "action": "Iniciar a minha pesquisa",
+    "hero": {
+      "title": "O seu próximo veículo",
+      "emphasis": "começa pelos seus critérios.",
+      "description": "Partilhe as suas necessidades, o orçamento e as preferências. A CAM AUTO analisa o pedido para o ajudar a identificar as possibilidades.",
+      "alt": "Pesquisa automóvel personalizada na CAM AUTO",
+      "placeholder": "Fotografia automóvel a disponibilizar"
+    },
+    "service": {
+      "title": "Uma pesquisa à medida das suas necessidades",
+      "description": "Procura um modelo específico, um veículo familiar ou uma ferramenta de trabalho? A CAM AUTO analisa pedidos de particulares e profissionais.",
+      "next": "Escolha uma categoria, indique as prioridades e diga onde aceita alternativas. Esses elementos servirão de base à conversa com a CAM AUTO."
+    },
+    "universes": "Que veículo procura?",
+    "categories": {
+      "cars": {
+        "title": "Automóvel",
+        "description": "Para o dia a dia, a família ou um projeto automóvel específico."
+      },
+      "vans": {
+        "title": "Comercial ligeiro",
+        "description": "Para transporte de carga, adaptação ou deslocações profissionais."
+      },
+      "trucks": {
+        "title": "Veículo pesado",
+        "description": "Para necessidades específicas de transporte, carroçaria ou equipamento."
+      },
+      "equipment": {
+        "title": "Máquina de obras públicas",
+        "description": "Para terraplanagem, movimentação de cargas ou trabalhos em obra."
+      },
+      "other": {
+        "title": "Outra necessidade",
+        "description": "Descreva o veículo pretendido."
+      }
+    },
+    "journey": {
+      "title": "Como funciona?",
+      "steps": [
+        [
+          "Defina os seus critérios",
+          "Indique o veículo que procura, as suas preferências e o orçamento."
+        ],
+        [
+          "Vamos falar do seu projeto",
+          "A CAM AUTO analisa o seu pedido e esclarece consigo as possibilidades de pesquisa."
+        ],
+        [
+          "Analise as propostas",
+          "Conheça os veículos que correspondem às suas expectativas e fale com a CAM AUTO sobre as opções."
+        ]
+      ]
+    },
+    "catalogue": {
+      "title": "E se o seu veículo já estiver disponível?",
+      "description": "Consulte os nossos veículos à venda antes de iniciar a sua pesquisa personalizada.",
+      "action": "Descobrir os nossos veículos"
+    },
+    "faq": {
+      "title": "Perguntas frequentes",
+      "items": [
+        [
+          "Como funciona a pesquisa personalizada?",
+          "Descreve as suas necessidades, os critérios e o orçamento. A CAM AUTO pode depois falar consigo sobre as possibilidades."
+        ],
+        [
+          "Preciso de saber o modelo exato?",
+          "Não. Pode começar pela categoria e pela utilização. A marca e o modelo são facultativos."
+        ],
+        [
+          "Posso indicar um orçamento máximo?",
+          "Sim. Indique o limite em euros e esclareça se o orçamento é flexível ou se inclui IVA."
+        ],
+        [
+          "Posso procurar um veículo profissional?",
+          "Sim. Indique a utilização profissional e descreva as necessidades de carga, transporte ou equipamento."
+        ],
+        [
+          "Posso procurar uma máquina de obras públicas?",
+          "Sim. O formulário inclui critérios específicos como as horas de funcionamento ou o peso operacional."
+        ],
+        [
+          "Posso incluir um anúncio como referência?",
+          "Sim. Pode acrescentar até cinco ligações para anúncios que ilustrem o seu pedido."
+        ],
+        [
+          "Posso apresentar um pedido a partir de Portugal?",
+          "Sim. Indique o seu país e, se o souber, o país de destino do veículo."
+        ],
+        [
+          "Como posso saber as condições do serviço?",
+          "Contacte a CAM AUTO para conversar sobre as condições aplicáveis à sua pesquisa."
+        ]
+      ]
+    },
+    "end": "Tem um veículo em mente? Vamos falar do seu projeto.",
+    "form": {
+      "title": "Descreva a sua pesquisa",
+      "intro": "Indique os critérios e os seus contactos em quatro etapas. Pode editar as respostas antes de enviar.",
+      "progress": "Progresso da pesquisa",
+      "steps": {
+        "vehicle": "Veículo",
+        "criteria": "Critérios",
+        "budget": "Orçamento e projeto",
+        "contact": "Contactos e resumo"
+      },
+      "stepTitle": "Etapa {{number}} de 4 · {{title}}",
+      "choose": "Categoria",
+      "select": "Selecionar",
+      "any": "Sem preferência",
+      "requiredHint": "Os campos assinalados com um asterisco (*) são obrigatórios.",
+      "criteriaHint": "Todos os critérios são facultativos. Preencha apenas os que são importantes para si.",
+      "budgetHint": "Indique o orçamento em euros se já o definiu.",
+      "advanced": "Mostrar critérios técnicos avançados",
+      "extras": "Acrescentar prioridades, informações e ligações",
+      "linksHint": "Uma ligação HTTP ou HTTPS por linha, até {{count}}. Servem de referência para a pesquisa.",
+      "review": "Resumo da sua pesquisa",
+      "edit": "Editar",
+      "editStep": "Editar a etapa {{title}}",
+      "empty": "Não foram indicados critérios.",
+      "next": "Continuar",
+      "previous": "Anterior",
+      "send": "Enviar a minha pesquisa personalizada",
+      "sending": "A enviar…",
+      "sent": "A CAM AUTO recebeu o seu pedido de pesquisa.",
+      "restart": "Preparar outra pesquisa"
+    },
+    "fields": {
+      "condition": "Estado pretendido",
+      "usage": "Utilização",
+      "vehicleType": "Tipo de veículo pretendido",
+      "make": "Marca",
+      "model": "Modelo",
+      "trim": "Versão ou nível de equipamento",
+      "body": "Carroçaria",
+      "yearMin": "Ano mínimo",
+      "yearMax": "Ano máximo",
+      "distance": "Quilometragem máxima (km)",
+      "fuel": "Combustível",
+      "engine": "Motorização",
+      "gearbox": "Caixa de velocidades",
+      "power": "Potência pretendida (cv)",
+      "color": "Cor",
+      "equipment": "Equipamentos",
+      "volume": "Volume de carga (m³)",
+      "payload": "Carga útil (kg)",
+      "dimensions": "Dimensões úteis",
+      "seats": "Número de lugares",
+      "axles": "Configuração dos eixos",
+      "grossWeight": "Peso bruto (kg)",
+      "euro": "Norma Euro",
+      "hours": "Horas máximas de funcionamento",
+      "weight": "Peso operacional (kg)",
+      "lifting": "Capacidade de elevação (kg)",
+      "accessories": "Acessórios necessários",
+      "budgetMin": "Orçamento mínimo (€)",
+      "budgetMax": "Orçamento máximo (€)",
+      "flexible": "Orçamento flexível",
+      "tax": "Orçamento expresso em",
+      "deadline": "Prazo pretendido",
+      "destination": "País de destino",
+      "destinationOther": "Indique o país de destino",
+      "details": "Informações complementares",
+      "essential": "Critérios indispensáveis",
+      "alternatives": "Alternativas aceites",
+      "references": "Ligações para anúncios",
+      "profile": "Perfil",
+      "firstName": "Nome",
+      "lastName": "Apelido",
+      "company": "Empresa",
+      "email": "Endereço de e-mail",
+      "phone": "Telefone",
+      "city": "Localidade",
+      "country": "País de residência",
+      "countryOther": "Indique o seu país",
+      "contactMethod": "Contacto preferido"
+    },
+    "options": {
+      "new": "Novo",
+      "used": "Usado",
+      "personal": "Particular / pessoal",
+      "professional": "Profissional",
+      "petrol": "Gasolina",
+      "diesel": "Gasóleo",
+      "hybrid": "Híbrido",
+      "electric": "Elétrico",
+      "other": "Outro",
+      "manual": "Manual",
+      "automatic": "Automática",
+      "yes": "Sim",
+      "no": "Não",
+      "ttc": "Com IVA",
+      "ht": "Sem IVA",
+      "FR": "França",
+      "PT": "Portugal",
+      "email": "E-mail",
+      "phone": "Telefone"
+    },
+    "errors": {
+      "required": "Preencha este campo para continuar.",
+      "number": "Introduza um número positivo ou zero no formato indicado.",
+      "year": "Introduza um ano entre {{min}} e {{max}}.",
+      "yearOrder": "O ano máximo deve ser igual ou superior ao ano mínimo.",
+      "budgetOrder": "O orçamento máximo deve ser igual ou superior ao mínimo.",
+      "email": "Introduza um endereço de e-mail válido.",
+      "phone": "Introduza um número de 7 a 15 algarismos, com indicativo internacional se necessário.",
+      "link": "Introduza uma ligação HTTP ou HTTPS válida por linha.",
+      "linkCount": "O limite é de {{count}} ligações.",
+      "network": "A ligação falhou. Os dados mantêm-se disponíveis e pode tentar novamente.",
+      "server": "Não foi possível confirmar a receção. Os dados mantêm-se disponíveis.",
+      "validation": "O serviço não aceitou os dados. Reveja o pedido antes de tentar novamente."
+    }
+  },
+  "consignment": {
+    "seoTitle": "Venda à consignação de automóveis e veículos profissionais",
+    "action": "Confiar o meu veículo",
+    "hero": {
+      "title": "Confie-nos o seu veículo.",
+      "emphasis": "Simplifique a venda.",
+      "description": "A CAM AUTO acompanha particulares e profissionais na colocação dos seus veículos à venda.",
+      "alt": "Serviço de venda à consignação da CAM AUTO",
+      "placeholder": "Fotografia do serviço a disponibilizar"
+    },
+    "principle": {
+      "title": "Como é a venda à consignação?",
+      "description": "Confia à CAM AUTO a colocação do seu veículo à venda, de acordo com condições definidas em conjunto.",
+      "start": "Para começar, indique o tipo de veículo, as suas características e o seu estado. A CAM AUTO poderá então conversar consigo sobre as condições e a apresentação do veículo."
+    },
+    "benefits": {
+      "title": "O que o serviço lhe oferece",
+      "items": [
+        [
+          "Contacto direto",
+          "Fale com a CAM AUTO sobre a venda e as informações úteis para o anúncio."
+        ],
+        [
+          "Um processo organizado",
+          "Reúna as características, o estado e as fotografias do veículo num só local."
+        ],
+        [
+          "França e Portugal",
+          "Indique onde se encontra o veículo para discutir o seu projeto com a CAM AUTO."
+        ]
+      ]
+    },
+    "journey": {
+      "title": "Como funciona?",
+      "steps": [
+        [
+          "Apresente o seu veículo",
+          "Indique as principais características e, se desejar, junte fotografias."
+        ],
+        [
+          "Fale com a CAM AUTO",
+          "A CAM AUTO analisa o pedido e fala consigo sobre o seu projeto de venda."
+        ],
+        [
+          "Defina as condições",
+          "Acorde com a CAM AUTO as condições de colocação à venda."
+        ],
+        [
+          "Colocação do veículo à venda",
+          "O veículo pode ser colocado à venda depois de aprovadas as condições."
+        ]
+      ]
+    },
+    "end": {
+      "title": "Quer confiar o seu veículo à CAM AUTO?",
+      "call": "Ligar à CAM AUTO"
+    },
+    "faq": {
+      "title": "Perguntas frequentes",
+      "items": [
+        [
+          "O que é a venda automóvel à consignação?",
+          "Confia a colocação do veículo à venda a um intermediário, segundo condições definidas em conjunto."
+        ],
+        [
+          "Que tipos de veículos posso propor?",
+          "Pode apresentar um automóvel, um comercial ligeiro, um pesado ou uma máquina de construção. A CAM AUTO analisa cada pedido."
+        ],
+        [
+          "Como posso apresentar o meu veículo?",
+          "Comece pela categoria, marca, modelo, ano e estado. Também pode contactar a CAM AUTO por telefone."
+        ],
+        [
+          "Posso anexar fotografias?",
+          "O formulário permite selecionar e verificar várias fotografias JPEG, PNG ou WebP antes do envio, quando este estiver disponível."
+        ],
+        [
+          "Posso propor um veículo profissional?",
+          "Sim. Selecione «Profissional» na etapa dos contactos e indique o nome da sua empresa."
+        ],
+        [
+          "Como posso saber as condições de consignação?",
+          "Contacte a CAM AUTO para conversar sobre as condições aplicáveis ao seu veículo e ao seu projeto."
+        ],
+        [
+          "Posso apresentar um veículo que esteja em Portugal?",
+          "Pode indicar que o veículo se encontra em Portugal. As condições são definidas com a CAM AUTO."
+        ]
+      ]
+    },
+    "form": {
+      "eyebrow": "O seu projeto de venda",
+      "title": "Apresente o seu veículo.",
+      "intro": "Prepare as informações úteis, desde a identificação do veículo até aos seus contactos.",
+      "progress": "Progresso do pedido",
+      "steps": {
+        "vehicle": "Veículo",
+        "media": "Fotos e detalhes",
+        "owner": "Contactos",
+        "review": "Resumo"
+      },
+      "titles": { "vehicle": "Fale-nos sobre o seu veículo", "media": "Apresente o seu veículo em pormenor", "owner": "Como podemos contactá-lo?" },
+      "descriptions": { "vehicle": "Escolha uma categoria para ver as características relevantes.", "media": "Adicione fotografias e detalhes que ajudem a CAM AUTO a analisar o seu pedido.", "owner": "Indique os dados necessários para a CAM AUTO entrar em contacto consigo." },
+      "tips": { "vehicle": "Indique as características que conhece. Os pormenores técnicos secundários são facultativos.", "media": "Fotografias nítidas, tiradas de vários ângulos, facilitam a análise do pedido.", "owner": "Verifique o endereço de e-mail e o número de telefone antes de enviar o pedido." },
+      "photoTips": { "road": "Inclua vistas exteriores, o habitáculo, o painel de instrumentos e eventuais defeitos.", "equipment": "Fotografe a máquina de vários ângulos, o posto de condução, o contador de horas e eventuais defeitos." },
+      "categories": { "cars": "Automóvel", "vans": "Comercial ligeiro", "trucks": "Veículo pesado", "equipment": "Máquina de obras públicas" },
+      "equipmentExample": "Ex. Miniescavadora",
+      "requiredHint": "Os campos assinalados com um asterisco (*) são obrigatórios.",
+      "mediaHint": "Estas informações e os anexos são facultativos. Evite documentos de identificação ou com dados sensíveis.",
+      "optional": "(facultativo)",
+      "select": "Selecionar",
+      "next": "Continuar",
+      "previous": "Anterior",
+      "edit": "Editar",
+      "editStep": "Editar a etapa {{step}}",
+      "nothingAdded": "Não foram adicionados detalhes.",
+      "send": "Enviar o meu pedido de consignação",
+      "sending": "A enviar…",
+      "sent": "O seu pedido de venda à consignação foi enviado à CAM AUTO.",
+      "newInquiry": "Apresentar outro veículo",
+      "sendError": "Não foi possível confirmar o envio. Os seus dados continuam disponíveis. Pode tentar novamente ou ligar à CAM AUTO.",
+      "fields": {
+        "category": "Categoria",
+        "make": "Marca",
+        "model": "Modelo",
+        "trim": "Versão ou nível de equipamento",
+        "year": "Ano",
+        "mileage": "Quilometragem (km)",
+        "hours": "Horas de funcionamento",
+        "fuel": "Combustível",
+        "engine": "Motorização",
+        "equipmentType": "Tipo de máquina",
+        "gearbox": "Caixa de velocidades",
+        "condition": "Estado geral",
+        "price": "Preço pretendido (€)",
+        "description": "Descrição do veículo",
+        "defects": "Defeitos conhecidos",
+        "additional": "Informações complementares",
+        "photos": "Fotografias",
+        "documents": "Documentos",
+        "ownerType": "Perfil",
+        "firstName": "Nome",
+        "lastName": "Apelido",
+        "company": "Nome da empresa",
+        "email": "Endereço de e-mail",
+        "phone": "Telefone",
+        "city": "Localidade",
+        "country": "País"
+      },
+      "options": {
+        "ownerType": {
+          "private": "Particular",
+          "professional": "Profissional"
+        },
+        "country": {
+          "FR": "França",
+          "PT": "Portugal",
+          "other": "Outro país"
+        },
+        "condition": {
+          "veryGood": "Muito bom",
+          "good": "Bom",
+          "fair": "Razoável",
+          "repair": "Necessita de reparações"
+        },
+        "fuel": {
+          "petrol": "Gasolina",
+          "diesel": "Gasóleo",
+          "hybrid": "Híbrido",
+          "electric": "Elétrico",
+          "other": "Outro"
+        },
+        "gearbox": {
+          "manual": "Manual",
+          "automatic": "Automática",
+          "other": "Outra"
+        }
+      },
+      "errors": {
+        "required": "Preencha este campo para continuar.",
+        "year": "Introduza um ano entre {{min}} e {{max}}.",
+        "email": "Introduza um endereço de e-mail válido.",
+        "phone": "Introduza um número de 7 a 15 algarismos, com indicativo internacional se necessário.",
+        "number": "Introduza um número positivo ou zero no formato indicado."
+      }
+    },
+    "files": {
+      "photos": "Adicionar fotografias",
+      "documents": "Adicionar documentos PDF",
+      "photosHint": "Selecione ou arraste até {{count}} imagens JPEG, PNG ou WebP ({{size}} MB cada). Converta as fotografias HEIC para JPEG antes de as adicionar.",
+      "documentsHint": "Selecione ou arraste até {{count}} documentos PDF ({{size}} MB cada). O limite total com as fotografias é de {{total}} MB.",
+      "selected": "{{selected}} / {{max}} ficheiros selecionados",
+      "remove": "Remover {{file}}",
+      "errors": {
+        "format": "{{file}} · Este formato não é aceite.",
+        "size": "{{file}} · O ficheiro está vazio ou excede {{size}} MB.",
+        "duplicate": "{{file}} · Este ficheiro já está na lista.",
+        "count": "{{file}} · O limite é de {{max}} ficheiros.",
+        "total": "{{file}} · Os anexos excederiam o limite de {{total}} MB."
+      }
+    }
+  },
+  "rental": {
+    "heading": "Alugue o veículo adequado às suas necessidades.",
+    "demoNotice": "Ofertas de demonstração. Os veículos, preços e condições apresentados são fictícios.",
+    "browse": "Ver o catálogo",
+    "inquiryTitle": "Pedido de aluguer",
+    "ctaTitle": "Procura um veículo específico?",
+    "ctaDescription": "Indique o veículo, as datas pretendidas e as necessidades do seu projeto.",
+    "priceMin": "Orçamento mín. por dia (€)",
+    "priceMax": "Orçamento máx. por dia (€)",
+    "priceAsc": "Preço diário crescente",
+    "priceDesc": "Preço diário decrescente",
+    "onRequest": "Preço sob consulta",
+    "from": "A partir de",
+    "view": "Ver a oferta de aluguer",
+    "prices": "Preços de aluguer",
+    "termsTitle": "Condições de aluguer",
+    "units": {
+      "day": "por dia",
+      "week": "por semana",
+      "month": "por mês"
+    },
+    "status": {
+      "published": "Oferta de aluguer",
+      "paused": "Oferta suspensa",
+      "draft": "Oferta não publicada"
+    },
+    "days_one": "{{count}} dia",
+    "days_other": "{{count}} dias",
+    "terms": {
+      "minimumDays": "Duração mínima",
+      "deposit": "Caução",
+      "includedKm": "Quilometragem incluída",
+      "extraKmPrice": "Quilómetro adicional",
+      "documents": "Documentos necessários",
+      "pickup": "Levantamento",
+      "return": "Devolução",
+      "insurance": "Seguro",
+      "restrictions": "Restrições",
+      "use": "Condições de utilização",
+      "delivery": "Entrega",
+      "fees": "Custos adicionais"
+    },
+    "startDate": "Data de início pretendida",
+    "endDate": "Data de fim pretendida",
+    "minimumHint_one": "Mínimo de {{count}} dia de calendário, incluindo as duas datas.",
+    "minimumHint_other": "Mínimo de {{count}} dias de calendário, incluindo as duas datas.",
+    "customerType": "Perfil",
+    "chooseCustomer": "Escolher um perfil",
+    "private": "Particular",
+    "business": "Profissional",
+    "additional": "Informações complementares",
+    "offerId": "Identificador da oferta",
+    "contextSubject": "Pedido de aluguer · {{title}}",
+    "requestOnly": "As datas são indicativas. A CAM AUTO confirmará a disponibilidade e as condições consigo.",
+    "prepare": "Preparar o meu pedido de aluguer",
+    "send": "Enviar o meu pedido de aluguer",
+    "sent": "O seu pedido foi enviado à CAM AUTO. O aluguer ainda está por confirmar.",
+    "afterRequest": "O que acontece a seguir?",
+    "similar": "Outras ofertas de aluguer",
+    "missingDescription": "Esta oferta pode ter sido retirada. Consulte as ofertas no catálogo de aluguer.",
+    "processTitle": "Como funciona o aluguer?",
+    "errors": {
+      "dateInvalid": "Introduza uma data válida.",
+      "datePast": "Escolha uma data de início a partir de hoje.",
+      "dateOrder": "A data de fim deve ser igual ou posterior à data de início.",
+      "dateMinimum_one": "Escolha um período de pelo menos {{count}} dia, incluindo as duas datas.",
+      "dateMinimum_other": "Escolha um período de pelo menos {{count}} dias, incluindo as duas datas."
+    },
+    "steps": {
+      "choose": {
+        "title": "Escolha o seu veículo",
+        "description": "Descubra os veículos propostos para aluguer."
+      },
+      "request": {
+        "title": "Envie o seu pedido",
+        "description": "Indique as datas pretendidas e as suas necessidades."
+      },
+      "discuss": {
+        "title": "Fale com a CAM AUTO",
+        "description": "A CAM AUTO analisa o pedido consigo e esclarece as condições de aluguer."
+      }
+    }
+  },
+  "vehicleDetail": {
+    "usedCondition": {
+      "veryGood": "Usado · Muito bom estado",
+      "good": "Usado · Bom estado",
+      "fair": "Usado · Estado satisfatório",
+      "unspecified": "Usado · Estado não indicado"
+    },
+    "summary": "O essencial",
+    "price": {
+      "includingTax": "IVA incluído",
+      "excludingTax": "Sem IVA",
+      "onRequest": "Preço sob consulta"
+    },
+    "reference": "Referência",
+    "vehicleId": "Identificador do veículo",
+    "gallery": "Galeria do veículo",
+    "noPhotos": "Fotografias indisponíveis",
+    "galleryCount": "{{current}} de {{total}}",
+    "photoNumber": "Fotografia {{count}}",
+    "previousImage": "Multimédia anterior",
+    "nextImage": "Multimédia seguinte",
+    "expand": "Abrir a galeria em ecrã inteiro",
+    "close": "Fechar a galeria",
+    "share": "Partilhar",
+    "copied": "Ligação copiada.",
+    "shareLink": "Ligação do anúncio",
+    "interested": "Tenho interesse",
+    "call": "Ligar à CAM AUTO",
+    "information": "Pedir informações",
+    "technical": "Características técnicas",
+    "description": "Descrição do veículo",
+    "equipment": "Equipamentos e opções",
+    "moreEquipment_one": "Ver mais {{count}} equipamento",
+    "moreEquipment_other": "Ver mais {{count}} equipamentos",
+    "documents": "Documentos técnicos",
+    "inquiryHeading": "O seu pedido sobre este veículo",
+    "inquiryHint": "Indique as informações que pretende obter sobre este anúncio.",
+    "demoDraft": "Rascunho de demonstração pronto a consultar.",
+    "intents": {
+      "interest": "Tenho interesse em {{title}}",
+      "information": "Pedido de informações · {{title}}",
+      "export": "Pedido de exportação para Portugal · {{title}}"
+    },
+    "exportDescription": "Pensa adquirir um veículo para exportar para Portugal? Fale com a CAM AUTO sobre o seu projeto.",
+    "export": "Colocar uma questão sobre exportação",
+    "exportSelected": "O pedido está associado à exportação para Portugal.",
+    "similar": "Veículos semelhantes",
+    "noSimilar": "De momento, não há veículos semelhantes disponíveis",
+    "missing": "Anúncio não encontrado",
+    "missingDescription": "Este anúncio pode ter sido retirado. Consulte as ofertas no catálogo de compra e venda.",
+    "error": "Não foi possível carregar este anúncio",
+    "errorDescription": "Pode tentar novamente ou voltar ao catálogo.",
+    "powerUnit": "cv",
+    "specs": {
+      "make": "Marca",
+      "model": "Modelo",
+      "trim": "Versão",
+      "condition": "Estado",
+      "year": "Ano",
+      "manufactureYear": "Ano de fabrico",
+      "firstRegistration": "Primeira matrícula",
+      "mileage": "Quilometragem",
+      "fuel": "Combustível",
+      "engine": "Motorização",
+      "power": "Potência",
+      "transmission": "Caixa de velocidades",
+      "drivetrain": "Tração",
+      "doors": "Portas",
+      "seats": "Lugares",
+      "exteriorColor": "Cor exterior",
+      "body": "Carroçaria",
+      "cargoDimensions": "Dimensões úteis",
+      "cargoVolume": "Volume de carga",
+      "payload": "Carga útil",
+      "grossWeight": "Peso bruto",
+      "combinedWeight": "Peso bruto do conjunto",
+      "axles": "Configuração dos eixos",
+      "euro": "Norma Euro",
+      "truckType": "Tipo de veículo",
+      "equipmentType": "Tipo de máquina",
+      "hours": "Horas de funcionamento",
+      "operatingWeight": "Peso operacional",
+      "dimensions": "Dimensões",
+      "liftingCapacity": "Capacidade de elevação"
+    },
+    "descriptionParts": {
+      "condition": "Estado do veículo",
+      "history": "Histórico",
+      "maintenance": "Manutenção",
+      "highlights": "Particularidades",
+      "additional": "Informações complementares"
+    },
+    "groups": {
+      "comfort": "Conforto",
+      "safety": "Segurança",
+      "technology": "Tecnologia",
+      "exterior": "Exterior",
+      "interior": "Interior",
+      "professional": "Equipamento profissional",
+      "accessories": "Acessórios"
+    },
+    "documentKinds": {
+      "specification": "Ficha técnica",
+      "manufacturer": "Documentação do fabricante",
+      "brochure": "Brochura",
+      "equipment": "Documentação de equipamento"
+    }
+  },
+  "salesCatalogue": {
+    "allVehicles": "Todos os veículos",
+    "filtersTitle": "Filtros",
+    "closeFilters": "Fechar filtros",
+    "technical": "Características técnicas",
+    "apply": "Aplicar filtros",
+    "reset": "Limpar filtros",
+    "any": "Todas as opções",
+    "rangeError": "O máximo deve ser igual ou superior ao mínimo.",
+    "keyword": "Palavras-chave",
+    "keywordPlaceholder": "Ex. Audi A4, Trafic, Kubota…",
+    "search": "Pesquisar",
+    "sortTitle": "Ordenar por",
+    "activeFilters": "Filtros ativos",
+    "remove": "Remover o filtro {{label}}",
+    "resultCount_zero": "Nenhum veículo",
+    "resultCount_one": "{{count}} veículo",
+    "resultCount_other": "{{count}} veículos",
+    "demoNotice": "Catálogo de demonstração. Os veículos, os preços e a disponibilidade são fictícios.",
+    "demoShort": "Demo",
+    "noMatch": "Nenhum veículo corresponde aos critérios",
+    "noStock": "De momento, não há anúncios publicados",
+    "emptyDescription": "Indique-nos os seus critérios e descubra o nosso serviço de pesquisa personalizada.",
+    "ctaTitle": "Não encontra o veículo que procura?",
+    "error": "Não foi possível carregar o catálogo",
+    "retry": "Tentar novamente",
+    "back": "Voltar ao catálogo",
+    "filters": {
+      "make": "Marca",
+      "model": "Modelo",
+      "condition": "Estado do veículo",
+      "priceMin": "Preço mín. (€)",
+      "priceMax": "Preço máx. (€)",
+      "yearMin": "Ano mín.",
+      "yearMax": "Ano máx.",
+      "mileageMax": "Quilometragem máx. (km)",
+      "engine": "Motorização",
+      "fuel": "Combustível",
+      "transmission": "Caixa de velocidades",
+      "powerMin": "Potência mín. (cv)",
+      "body": "Carroçaria",
+      "axles": "Configuração dos eixos",
+      "grossWeightMax": "Peso bruto máx. (kg)",
+      "euro": "Norma Euro",
+      "truckType": "Tipo de veículo",
+      "equipmentType": "Tipo de máquina",
+      "hoursMax": "Horas máx. (h)",
+      "operatingWeightMax": "Peso operacional máx. (kg)",
+      "seatsMin": "Lugares mín.",
+      "cargoVolumeMin": "Volume de carga mín. (m³)",
+      "payloadMin": "Carga útil mín. (kg)"
+    },
+    "sort": {
+      "recent": "Mais recentes",
+      "priceAsc": "Preço crescente",
+      "priceDesc": "Preço decrescente",
+      "yearDesc": "Ano decrescente",
+      "mileageAsc": "Quilometragem crescente",
+      "hoursAsc": "Horas de funcionamento crescentes"
+    },
+    "status": {
+      "available": "Disponível",
+      "reserved": "Reservado",
+      "sold": "Vendido",
+      "unavailable": "Indisponível"
+    },
+    "specs": {
+      "year": "Ano",
+      "mileage": "Quilometragem",
+      "fuel": "Combustível",
+      "transmission": "Caixa",
+      "axles": "Eixos",
+      "grossWeight": "Peso bruto",
+      "hours": "Horas",
+      "operatingWeight": "Peso operacional",
+      "equipmentType": "Tipo de máquina"
+    },
+    "values": {
+      "new": "Novo",
+      "used": "Usado",
+      "petrol": "Gasolina",
+      "diesel": "Gasóleo",
+      "hybrid": "Híbrido",
+      "electric": "Elétrico",
+      "manual": "Manual",
+      "automatic": "Automática",
+      "fwd": "Tração dianteira",
+      "rwd": "Tração traseira",
+      "awd": "Tração integral",
+      "hatchback": "Compacto",
+      "saloon": "Berlina",
+      "suv": "SUV",
+      "estate": "Carrinha",
+      "coupe": "Coupé",
+      "panelVan": "Furgão",
+      "pickup": "Pick-up",
+      "refrigerated": "Frigorífico",
+      "tractor": "Trator rodoviário",
+      "boxTruck": "Camião de caixa fechada",
+      "tipper": "Basculante",
+      "flatbed": "Plataforma",
+      "excavator": "Escavadora",
+      "loader": "Pá carregadora",
+      "telehandler": "Manipulador telescópico",
+      "compactor": "Compactador"
+    }
+  },
+  "footerContent": {
+    "socialNewTab": "novo separador",
+    "facebookUnavailable": "Facebook CAM AUTO, ligação indisponível",
+    "description": "Automóveis e veículos profissionais para particulares e empresas.",
+    "vehicles": "Os nossos veículos",
+    "legal": "Informações legais",
+    "copyright": "© {{year}} CAM AUTO. Todos os direitos reservados."
+  },
+  "contactForm": {
+    "title": "Escreva-nos",
+    "direct": "Contacte-nos diretamente",
+    "required": "Os campos assinalados com * são obrigatórios.",
+    "optional": "(facultativo)",
+    "select": "Escolher um serviço",
+    "fields": {
+      "firstName": "Nome próprio",
+      "lastName": "Apelido",
+      "company": "Empresa",
+      "email": "Endereço de e-mail",
+      "phone": "Telefone",
+      "service": "Serviço pretendido",
+      "subject": "Assunto do pedido",
+      "message": "Mensagem"
+    },
+    "services": {
+      "purchase": "Compra de um veículo",
+      "sale": "Venda de um veículo",
+      "rental": "Aluguer",
+      "consignment": "Venda à consignação",
+      "search": "Pesquisa personalizada",
+      "export": "Exportação para Portugal",
+      "other": "Outro pedido"
+    },
+    "hints": {
+      "purchase": "Indique o veículo ou a categoria que lhe interessa.",
+      "sale": "Indique a marca, o modelo e a quilometragem do veículo.",
+      "rental": "Indique o tipo de veículo e as datas pretendidas.",
+      "consignment": "Indique o modelo, a quilometragem e o estado geral do veículo.",
+      "search": "Indique o seu orçamento e os critérios prioritários.",
+      "export": "Indique o veículo e a cidade de destino em Portugal.",
+      "other": "Descreva brevemente o seu pedido."
+    },
+    "errors": {
+      "required": "Preencha este campo.",
+      "email": "Introduza um endereço de e-mail válido.",
+      "phone": "Introduza um número de telefone válido, com o indicativo se necessário.",
+      "length": "Reduza o conteúdo deste campo."
+    },
+    "send": "Enviar a mensagem",
+    "prepare": "Preparar a mensagem",
+    "sending": "A enviar…",
+    "sent": "A sua mensagem foi enviada à CAM AUTO.",
+    "failed": "Não foi possível confirmar o envio. Os dados introduzidos foram mantidos. Também pode ligar para",
+    "showDraft": "Mostrar o texto para copiar"
+  },
+  "company": {
+    "emailLabel": "Endereço de e-mail da CAM AUTO",
+    "contactTitle": "Telefone, e-mail e redes sociais",
+    "phone": "Telefone",
+    "email": "E-mail",
+    "locations": "As nossas moradas",
+    "visitTitle": "Atendimento perto de Toulouse",
+    "appointmentOnly": "Atendimento exclusivamente por marcação.",
+    "contactStripLocation": "Grenade, perto de Toulouse · Por marcação",
+    "headquarters": "Sede social",
+    "map": "Ver a morada no Google Maps"
+  },
+  "inquiries": {
+    "write": "Preparar um e-mail",
+    "consignment": {
+      "title": "Apresente-nos o seu veículo",
+      "description": "Para podermos analisar o seu pedido de venda à consignação, envie-nos uma breve descrição do veículo. Pode anexar fotografias ao seu e-mail.",
+      "first": "Categoria, marca, modelo e ano.",
+      "second": "Quilometragem, estado geral e localização do veículo.",
+      "third": "Preço pretendido e dados de contacto.",
+      "subject": "Pedido de venda à consignação",
+      "body": "Olá, CAM AUTO,\n\nGostaria de vos apresentar um veículo para venda à consignação.\n\nCategoria, marca, modelo e ano:\nQuilometragem e estado geral:\nLocalização:\nPreço pretendido:\nOs meus contactos:\n"
+    },
+    "customSearch": {
+      "title": "Descreva o veículo que procura",
+      "description": "Indique as características essenciais e os critérios em que tem flexibilidade.",
+      "first": "Categoria do veículo, utilização prevista e marcas ou modelos considerados.",
+      "second": "Orçamento, quilometragem máxima e equipamento pretendido.",
+      "third": "Prazo pretendido e dados de contacto.",
+      "subject": "Pedido de pesquisa personalizada",
+      "body": "Olá, CAM AUTO,\n\nProcuro um veículo com os seguintes critérios.\n\nCategoria e utilização:\nMarcas ou modelos considerados:\nOrçamento e quilometragem máxima:\nEquipamento pretendido:\nPrazo:\nOs meus contactos:\n"
+    }
+  },
+  "rentalAvailability": {
+    "title": "Veículos disponíveis para aluguer",
+    "empty": "De momento, não há anúncios de aluguer publicados",
+    "details": "Para pedir informações sobre disponibilidade ou preços, indique o tipo de veículo e as datas pretendidas."
+  },
+  "homepage": {
+    "hero": {
+      "territory": "França — Portugal",
+      "titleLead": "Automóveis",
+      "titleAccent": "e muito mais.",
+      "description": "Compra, venda, aluguer e pesquisa personalizada de veículos para particulares e profissionais.",
+      "vehicles": "Descobrir os nossos veículos",
+      "services": "Descobrir os nossos serviços",
+      "pause": "Pausar o vídeo",
+      "play": "Reproduzir o vídeo"
+    },
+    "services": {
+      "intro": "Quatro formas de avançar com o seu projeto de compra, venda ou aluguer de um veículo.",
+      "sales": "Explore os veículos à venda ou fale connosco sobre um veículo que pretende vender.",
+      "rental": "Encontre o veículo adequado à sua utilização, das deslocações diárias à obra.",
+      "consignment": "Apresente-nos o seu veículo para conversarmos sobre a venda à consignação.",
+      "customSearch": "Indique o tipo de veículo, o seu orçamento e os critérios prioritários.",
+      "actions": {
+        "sales": "Ver o catálogo",
+        "rental": "Explorar o aluguer",
+        "consignment": "Apresentar o meu veículo",
+        "customSearch": "Conhecer o serviço"
+      }
+    },
+    "quickSearch": {
+      "title": "Encontre um veículo",
+      "purpose": "O seu projeto",
+      "sales": "Comprar",
+      "rental": "Alugar",
+      "category": "Tipo de veículo",
+      "submit": "Ver veículos"
+    },
+    "categories": {
+      "title": "Da estrada à obra.",
+      "intro": "Explore o catálogo por categoria.",
+      "choose": "Escolher uma categoria de veículos",
+      "open": "Ver o catálogo",
+      "openCategory": "Ver o catálogo — {{category}}",
+      "alt": { "cars": "Automóvel", "vans": "Veículo comercial ligeiro", "trucks": "Veículo pesado", "equipment": "Máquina de obras públicas" },
+      "carsTitle": "Automóveis",
+      "cars": "Dos automóveis do dia a dia aos modelos de gama alta.",
+      "vans": "Veículos adaptados às suas deslocações e à sua atividade.",
+      "trucks": "Veículos destinados ao transporte profissional.",
+      "equipment": "Máquinas para as necessidades das suas obras."
+    },
+    "latest": {
+      "title": "Últimos anúncios",
+      "catalogue": "Ver o catálogo",
+      "view": "Consultar o veículo",
+      "empty": "De momento, não há anúncios publicados",
+      "description": "Os veículos disponíveis para venda serão apresentados aqui."
+    },
+    "about": {
+      "title": "Por detrás da CAM AUTO",
+      "description": "Na CAM AUTO, cada projeto começa com uma conversa. Quer já tenha um veículo em mente, quer ainda esteja a definir o que procura, conversamos consigo para perceber o que precisa e analisar as opções.",
+      "image": "O ambiente de trabalho da CAM AUTO"
+    },
+    "filter": {
+      "all": "Todas as categorias",
+      "empty": "Não há anúncios publicados nesta categoria"
+    }
+  },
+  "skip": "Saltar para o conteúdo",
+  "nav": "Navegação principal",
+  "menu": "Menu",
+  "close": "Fechar menu",
+  "language": "Idioma",
+  "breadcrumb": "Navegação hierárquica",
+  "footer": "Rodapé",
+  "loading": "A carregar…",
+  "contactAction": "Contacte-nos",
+  "footerContact": "Contactos",
+  "social": "Redes sociais",
+  "catalogue": { "pagination": "Paginação", "previous": "Anterior", "next": "Seguinte", "page": "Página {{page}}" },
+  "media": {
+    "image": "Espaço para imagem",
+    "video": "Espaço para vídeo",
+    "logo": "Espaço para logótipo",
+    "homeVideo": "Vídeo de apresentação da CAM AUTO"
+  },
+  "territory": "França e Portugal",
+  "services": "Os nossos serviços",
+  "categoriesTitle": "Categorias de veículos",
+  "categories": {
+    "cars": "Automóveis",
+    "vans": "Veículos comerciais",
+    "trucks": "Veículos pesados",
+    "equipment": "Máquinas de obras públicas"
+  },
+  "back": "Voltar à página inicial",
+  "pageTitles": {
+    "home": "Automóveis e veículos profissionais",
+    "sales": "Veículos à venda",
+    "rental": "Aluguer de veículos",
+    "customSearch": "Pesquisa personalizada de veículos"
+  },
+  "pages": {
+    "home": [
+      "Automóveis e muito mais.",
+      "Compra e venda, aluguer, venda à consignação e pesquisa personalizada de veículos em França e Portugal.",
+      "Página inicial"
+    ],
+    "sales": [
+      "Compra e venda",
+      "Explore o catálogo CAM AUTO e refine a pesquisa por automóveis, veículos comerciais, pesados e máquinas de obras públicas."
+    ],
+    "saleVehicle": [
+      "Veículo para venda",
+      "Os dados deste veículo serão adicionados com o catálogo."
+    ],
+    "rental": [
+      "Aluguer",
+      "Aluguer de veículos e máquinas para particulares e profissionais."
+    ],
+    "rentalVehicle": [
+      "Veículo para aluguer",
+      "Os dados deste veículo serão adicionados com o catálogo."
+    ],
+    "consignment": [
+      "Venda à consignação",
+      "Apresente o seu automóvel ou veículo profissional à CAM AUTO para avaliar a venda à consignação em França ou Portugal."
+    ],
+    "customSearch": [
+      "Pesquisa personalizada",
+      "Peça à CAM AUTO uma pesquisa personalizada de um automóvel, comercial ligeiro, veículo pesado ou máquina de obras públicas, em França ou Portugal."
+    ],
+    "contact": [
+      "Contacto",
+      "Fale com a CAM AUTO sobre o veículo de que precisa."
+    ],
+    "legal": [
+      "Aviso legal",
+      "As informações legais serão adicionadas antes da publicação."
+    ],
+    "privacy": [
+      "Política de privacidade",
+      "A política de privacidade será publicada antes do lançamento."
+    ],
+    "notFound": [
+      "Página não encontrada",
+      "O endereço solicitado não corresponde a nenhuma página."
+    ]
+  }
+}

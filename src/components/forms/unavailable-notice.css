@@ -1,0 +1,6 @@
+.contact-feedback { position: relative; margin-block-start: 1rem; padding: 1rem; border-inline-start: 2px solid var(--theme-accent); background: var(--theme-background); animation: form-notice-in 200ms ease-out; }
+.contact-feedback > [role="status"] { padding-inline-end: 2.75rem; margin-block-end: .75rem; }
+.contact-feedback .contact-feedback__close { position: absolute; inset: .35rem .35rem auto auto; width: var(--target-size); padding: 0; }
+.contact-feedback summary { cursor: pointer; padding-block: .7rem; }
+.contact-feedback details { margin-top: .55rem; }
+@keyframes form-notice-in { from { opacity: 0; transform: translateY(4px); } }

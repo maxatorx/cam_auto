@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-plesk/
+.env*
+!.env.example
+backend/vendor/
+backend/storage/

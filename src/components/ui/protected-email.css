@@ -1,0 +1,15 @@
+.protected-email {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--protected-email-gap, .65rem);
+  min-height: var(--target-size);
+  max-width: 100%;
+}
+.protected-email svg { flex: none; color: var(--theme-accent); }
+.protected-email img {
+  display: block;
+  min-width: 0;
+  height: auto;
+  user-select: none;
+  -webkit-user-drag: none;
+}

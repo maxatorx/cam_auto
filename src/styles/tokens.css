@@ -1,0 +1,96 @@
+@font-face {
+  font-family: 'Instrument Sans';
+  src: url('/assets/fonts/instrument-sans-latin.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --green-deep: #123b29;
+  --green-dark: #0b261c;
+  --green-medium: #24543d;
+  --gold: #c59a42;
+  --white: #fff;
+  --off-white: #f7f8f5;
+  --gray-light: #e8ebe8;
+  --gray-medium: #64706a;
+  --text-dark: #171c19;
+  --theme-primary: var(--green-deep);
+  --theme-primary-foreground: var(--white);
+  --theme-secondary: var(--green-medium);
+  --theme-accent: var(--gold);
+  --theme-background: var(--off-white);
+  --theme-surface: var(--white);
+  --theme-foreground: var(--text-dark);
+  --theme-muted: var(--gray-medium);
+  --theme-border: var(--gray-light);
+  --theme-control-border: #7d8a82;
+  --theme-success: #216346;
+  --theme-warning: #744f10;
+  --theme-error: #9c2c2c;
+  --theme-dark: var(--green-dark);
+  --theme-muted-on-dark: #d3ddd6;
+  --theme-focus: var(--green-medium);
+  --font-display: var(--font-body);
+  --weight-reading: 400;
+  --weight-emphasis: 600;
+  --weight-title: 550;
+  --weight-display: 530;
+  --weight-price: 650;
+  --tracking-display: -.035em;
+  --tracking-title: -.018em;
+  --leading-display: 1.03;
+  --leading-title: 1.14;
+  --leading-reading: 1.6;
+  --font-body: 'Instrument Sans', 'Segoe UI', system-ui, sans-serif;
+  --size-display: clamp(2.5rem, 5.35vw, 6.25rem);
+  --size-h1: clamp(2.15rem, 4.1vw, 4.125rem);
+  --size-hero-editorial: clamp(2.3rem, 4.5vw, 4.6rem);
+  --size-h2: clamp(1.75rem, 3.1vw, 2.85rem);
+  --size-h3: clamp(1.3rem, 2vw, 1.75rem);
+  --size-h4: 1.25rem;
+  --size-h5: 1.125rem;
+  --size-h6: 1rem;
+  --size-lead: clamp(1.0625rem, 1.6vw, 1.25rem);
+  --size-body: 1rem;
+  --size-small: .875rem;
+  --size-caption: .8125rem;
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --content-width: 80rem;
+  --reading-width: 65ch;
+  --gutter: clamp(1rem, 4vw, 3rem);
+  --section-space: clamp(3rem, 7vw, 6rem);
+  --radius-sm: .25rem;
+  --radius-md: .5rem;
+  --radius-pill: 100vw;
+  --shadow-raised: 0 .45rem 1.2rem rgb(11 38 28 / .08);
+  --duration-fast: 150ms;
+  --duration-enter: 210ms;
+  --ease-ui: cubic-bezier(.2, .65, .3, 1);
+  --layer-header: 10;
+  --layer-skip: 20;
+  --target-size: 2.75rem;
+  --header-height: 5.25rem;
+}
+
+@theme inline {
+  --color-primary: var(--theme-primary);
+  --color-primary-foreground: var(--theme-primary-foreground);
+  --color-secondary: var(--theme-secondary);
+  --color-accent: var(--theme-accent);
+  --color-background: var(--theme-background);
+  --color-surface: var(--theme-surface);
+  --color-foreground: var(--theme-foreground);
+  --color-muted: var(--theme-muted);
+  --color-border: var(--theme-border);
+  --color-success: var(--theme-success);
+  --color-warning: var(--theme-warning);
+  --color-error: var(--theme-error);
+}
