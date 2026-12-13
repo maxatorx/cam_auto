@@ -58,7 +58,7 @@ interface VehicleBase {
   firstRegistration?: string
   condition?: 'new' | 'used'
   conditionGrade?: 'veryGood' | 'good' | 'fair'
-  photos: readonly { src: MediaPath; alt?: Partial<Record<Language, string>> }[]
+  photos: readonly { src: MediaPath; preview?: MediaPath; alt?: Partial<Record<Language, string>> }[]
   video?: { src: MediaPath; captions?: Partial<Record<Language, MediaPath>> }
   equipment?: Partial<Record<EquipmentGroup, readonly LocalizedText[]>>
   publicDocuments?: readonly { kind: PublicDocumentKind; src: `/assets/documents/${string}.pdf`; title?: LocalizedText }[]

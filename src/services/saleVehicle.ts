@@ -1,3 +1,4 @@
+import { catalogueDemoEnabled, saleListings } from './salesCatalogue'
 import { specifications, type Vehicle } from '../types/vehicle'
 
 export type SaleVehicleResult =
@@ -19,18 +20,14 @@ function similarity(candidate: Vehicle, current: Vehicle) {
 
 export async function fetchSaleVehicle(slug: string, signal: AbortSignal): Promise<SaleVehicleResult> {
   try {
-    if (import.meta.env.DEV || import.meta.env.MODE === 'demo') {
-      const { demoVehicles } = await import('../catalogue/demoVehicles')
-      signal.throwIfAborted()
-      const vehicle = demoVehicles.find((entry) => entry.slug === slug || entry.id === slug)
-      if (!vehicle) return { status: 'missing' }
-      const similar = demoVehicles.filter((entry) => entry.id !== vehicle.id && entry.category === vehicle.category && entry.status === 'available')
-        .sort((a, b) => similarity(a, vehicle) - similarity(b, vehicle) || b.publishedAt.localeCompare(a.publishedAt))
-        .slice(0, 3)
-      return { status: 'ready', vehicle, similar, demo: true }
-    }
-    // Point d'intégration du futur service PHP, qui renverra la fiche publique et ses suggestions.
-    return { status: 'missing' }
+    const listings: readonly Vehicle[] = await saleListings()
+    signal.throwIfAborted()
+    const vehicle = listings.find((entry) => entry.slug === slug || entry.id === slug)
+    if (!vehicle) return { status: 'missing' }
+    const similar = listings.filter((entry) => entry.id !== vehicle.id && entry.category === vehicle.category && entry.status === 'available')
+      .sort((a, b) => similarity(a, vehicle) - similarity(b, vehicle) || b.publishedAt.localeCompare(a.publishedAt))
+      .slice(0, 3)
+    return { status: 'ready', vehicle, similar, demo: catalogueDemoEnabled }
   } catch {
     signal.throwIfAborted()
     return { status: 'error' }

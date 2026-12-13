@@ -15,7 +15,7 @@ export function SalesVehicleCard({ vehicle, language }: { vehicle: Vehicle; lang
   const inCatalogue = pathname === localePath('sales', language)
 
   return <VehicleCard category={vehicle.category} title={title} subtitle={vehicle.trim || undefined} reserved={vehicle.status === 'reserved'}
-    image={photo && { src: photo.src, alt: photo.alt?.[language] ?? title }}
+    image={photo && { src: photo.preview ?? photo.src, alt: photo.alt?.[language] ?? title }}
     conditionLabel={inCatalogue && vehicle.condition ? t(`salesCatalogue.values.${vehicle.condition}`) : undefined}
     inquiry={inCatalogue && (vehicle.status === 'available' || vehicle.status === 'reserved')
       ? { to: detail + '#vehicle-inquiry', label: t('vehicleDetail.information') } : undefined}

@@ -92,7 +92,7 @@ export function VehicleGallery({ vehicle, language, title, reserved }: { vehicle
         {vehicle.photos.map((item, position) => <li key={`${item.src}-${position}`}>
           <button type="button" className="detail-gallery__thumb" aria-current={index === position ? 'true' : undefined}
             aria-label={t('vehicleDetail.photoNumber', { count: position + 1 })} onClick={() => setIndex(position)}>
-            <ImageWithFallback src={item.src} label="" ratio="4 / 3" loading="lazy" />
+            <ImageWithFallback src={item.preview ?? item.src} label="" ratio="4 / 3" loading="lazy" />
           </button>
         </li>)}
         {vehicle.video && <li><button type="button" className="detail-gallery__thumb detail-gallery__thumb--video"

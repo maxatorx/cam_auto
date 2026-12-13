@@ -235,6 +235,7 @@
     }
   },
   "consignment": {
+    "listings": "Véhicules en dépôt-vente",
     "seoTitle": "Dépôt-vente automobile et véhicules professionnels",
     "action": "Confier mon véhicule",
     "hero": {
@@ -648,7 +649,7 @@
     "demoNotice": "Catalogue de démonstration. Les véhicules, tarifs et disponibilités sont fictifs.",
     "demoShort": "Démo",
     "noMatch": "Aucun véhicule ne correspond à ces critères",
-    "noStock": "Aucune annonce publiée pour le moment",
+    "noStock": "De nouveaux véhicules seront prochainement disponibles",
     "emptyDescription": "Confiez-nous vos critères et découvrez notre service de recherche personnalisée.",
     "ctaTitle": "Vous ne trouvez pas le véhicule que vous recherchez ?",
     "error": "Impossible de charger le catalogue",
@@ -824,7 +825,7 @@
   },
   "rentalAvailability": {
     "title": "Véhicules disponibles à la location",
-    "empty": "Aucune annonce de location publiée pour le moment",
+    "empty": "De nouveaux véhicules seront prochainement disponibles à la location",
     "details": "Pour une demande de disponibilité ou de tarif, précisez le type de véhicule et les dates souhaitées."
   },
   "homepage": {

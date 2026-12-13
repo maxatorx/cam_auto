@@ -4,6 +4,7 @@ import { resolve } from 'node:path'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defineConfig, loadEnv } from 'vite'
+import { inventory } from './src/catalogue/inventory.ts'
 import { mediaPaths } from './src/config/media.ts'
 import { pageMetadata } from './src/routes/metadata.ts'
 import { languageConfig, languages, localePath, paths, type PageId } from './src/routes/paths.ts'
@@ -26,6 +27,14 @@ export default defineConfig(({ mode }) => {
     base,
     build: { outDir: mode === 'plesk' ? 'dist-plesk' : 'dist' },
     define: {
+      __PUBLISHED_SALES__: JSON.stringify(inventory.filter((entry) => {
+        if (entry.publication !== 'published') return false
+        if (!entry.photos.length || entry.photos.some(({ src, preview }) =>
+          !existsSync(resolve('public', '.' + src)) || (preview && !existsSync(resolve('public', '.' + preview))))) {
+          throw new Error('Photos manquantes pour ' + entry.slug)
+        }
+        return true
+      })),
       __AVAILABLE_MEDIA__: JSON.stringify(
         Object.values(mediaPaths).filter((path) => existsSync(resolve('public', '.' + path))),
       ),

@@ -11,7 +11,7 @@ export type RentalVehicleResult =
   | { status: 'missing' | 'error' }
 
 async function rentalListings(signal: AbortSignal): Promise<readonly RentalListing[]> {
-  if (import.meta.env.DEV || import.meta.env.MODE === 'demo') {
+  if (import.meta.env.MODE === 'demo') {
     const { demoRentals } = await import('../catalogue/demoRentals')
     signal.throwIfAborted()
     return demoRentals.filter(({ offer, vehicle }) => offer.status !== 'draft' && rentalCategories.includes(vehicle.category))
@@ -51,7 +51,7 @@ export async function fetchRentalVehicle(slug: string, signal: AbortSignal): Pro
     const similar = listings.filter(({ vehicle, offer }) => offer.status === 'published' &&
       vehicle.id !== listing.vehicle.id && vehicle.category === listing.vehicle.category)
       .sort((a, b) => distance(listing, a) - distance(listing, b)).slice(0, 3)
-    return { status: 'ready', listing, similar, demo: import.meta.env.DEV || import.meta.env.MODE === 'demo' }
+    return { status: 'ready', listing, similar, demo: import.meta.env.MODE === 'demo' }
   } catch {
     signal.throwIfAborted()
     return { status: 'error' }

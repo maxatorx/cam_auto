@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next'
 import { catalogueParams, filterKeys, filterLabelKey, parseCatalogueQuery, visibleSorts, type CatalogueMode, type CatalogueQuery, type FilterKey, type Sort } from '../../catalogue/filters'
 import { FormField, Input, Select } from '../forms/Controls'
 import { PageIntro } from '../layout/PageIntro'
+import { catalogueDemoEnabled } from '../../services/salesCatalogue'
 import { Button, ButtonLink } from '../ui/Button'
 import { Container } from '../ui/Container'
 import { TextLink } from '../ui/TextLink'
@@ -165,6 +166,7 @@ export function CataloguePage<T>({ mode, fetchCatalogue, categories = vehicleCat
             {request.status === 'loading' && <div className="sales-vehicles" aria-hidden="true">
               {Array.from({ length: 3 }, (_, index) => <Skeleton key={index} ratio="4 / 3" />)}
             </div>}
+            {catalogueDemoEnabled && <p role="note">{t(rental ? 'rental.demoNotice' : 'salesCatalogue.demoNotice')}</p>}
             {request.status === 'error' && <EmptyState title={t('salesCatalogue.error')}
               action={<Button onClick={() => setAttempt((value) => value + 1)}>{t('salesCatalogue.retry')}</Button>} />}
             {result && !result.total && <EmptyState

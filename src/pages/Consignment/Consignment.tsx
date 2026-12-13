@@ -4,11 +4,17 @@ import { Breadcrumb } from '../../components/navigation/Breadcrumb'
 import { Container } from '../../components/ui/Container'
 import { FaqItems } from '../../components/ui/FaqItems'
 import { ImageWithFallback } from '../../components/ui/MediaFrame'
+import { publishedSales } from '../../services/salesCatalogue'
+import { SalesVehicleCard } from '../Sales/SalesVehicleCard'
+import '../../components/vehicles/catalogue-page.css'
 import { company } from '../../config/company'
 import { availableMedia } from '../../config/media'
 import { useCurrentPage } from '../../routes/current'
 import { ConsignmentForm, stepKeys, useConsignmentDraft } from './ConsignmentForm'
 import './consignment.css'
+
+const listings = publishedSales.filter((vehicle) => vehicle.channel === 'consignment' &&
+  (vehicle.status === 'available' || vehicle.status === 'reserved'))
 
 const formAnchor = '#consignment-form'
 
@@ -77,6 +83,17 @@ export default function Consignment() {
         <ConsignmentForm language={language} state={state} />
       </Container>
     </section>
+
+    {listings.length > 0 && <section className="consignment-section" aria-labelledby="consignment-listings">
+      <Container>
+        <h2 id="consignment-listings">{copy('listings')}</h2>
+        <ul className="sales-vehicles">
+          {listings.map((vehicle) => <li key={vehicle.id}>
+            <SalesVehicleCard vehicle={vehicle} language={language} />
+          </li>)}
+        </ul>
+      </Container>
+    </section>}
 
     <section className="consignment-section" aria-labelledby="consignment-faq">
       <Container className="consignment-editorial consignment-faq">

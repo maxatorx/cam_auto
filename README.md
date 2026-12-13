@@ -78,7 +78,9 @@ Les entrées HTML compilées comportent les titres et descriptions localisés. R
 
 Les routes publiques restent `/vente` et `/pt/venda`. Les URLs filtrées transmettent par exemple `?categorie=cars&make=Audi&priceMax=30000&sort=priceAsc&page=2`. La configuration des critères est dans `src/catalogue/filters.ts`, les véhicules sont typés dans `src/types/vehicle.ts` et la source de données est isolée dans `src/services/salesCatalogue.ts`.
 
-Le développement et un build explicite `npm run build -- --mode demo` chargent les exemples fictifs, signalés dans le catalogue et sur les cartes. Le build normal exclut ces données et affiche l’état vide. Le jeu de démonstration est dans `src/catalogue/demoVehicles.ts`.
+Le serveur local et les builds publics utilisent `src/catalogue/inventory.ts`. Seul le mode explicite `--mode demo` charge les exemples fictifs de vente et de location.
+
+Pour publier, compléter la fiche (description fr et pt-PT, année, specifications, prix ou priceBasis, status, publishedAt et updatedAt). Préparer les photos officielles hors de public, puis installer les WebP optimisés dans `public/assets/images/vehicles/<slug>/` à la publication. Renseigner src (grand format), preview (version légère pour cartes et miniatures) et alt bilingue. Utiliser des chemins commençant par /assets/ et placer la couverture en premier. Passer publication à published après validation. Vite exclut les brouillons et contrôle la présence des photos. Le canal consignment alimente aussi la page de dépôt-vente pour les véhicules disponibles ou réservés.
 
 Pour l’intégration PHP, le service doit envoyer la requête normalisée et recevoir une seule page, son total, le nombre de pages, les facettes de la catégorie et les modèles par marque. L’adaptateur doit valider et mapper les réponses au contrat TypeScript. Les combinaisons filtrées reçoivent `noindex` dans React et via `X-Robots-Tag` sur Apache lorsque `mod_headers` est actif. Le catalogue racine conserve ses URLs canoniques et variantes linguistiques si `VITE_SITE_URL` est renseignée. Les annonces définitives pourront être prérendues ou servies avec leur HTML et inscrites au sitemap quand des véhicules réels seront publiés.
 
@@ -86,7 +88,7 @@ Pour l’intégration PHP, le service doit envoyer la requête normalisée et re
 
 Les routes `/location`, `/pt/aluguer` et leurs fiches réemploient les composants de catalogue, de détail et de contact. `VehicleProfile` porte les données physiques partagées. `SaleOffer` et `RentalOffer` isolent les informations commerciales. Les catégories de location se règlent dans `src/config/rental.ts`. Les adaptateurs dans `src/services/rentalCatalogue.ts` sont les points d’intégration de la liste paginée et du détail PHP.
 
-Le budget et les tris de prix en location comparent les tarifs journaliers renseignés. Les tarifs hebdomadaires et mensuels restent indépendants. Les offres fictives et leurs modalités sont chargées uniquement en développement ou en build `--mode demo`.
+Le budget et les tris de prix en location comparent les tarifs journaliers renseignés. Les tarifs hebdomadaires et mensuels restent indépendants.
 
 Le formulaire transmet un champ `rental` avec `offerId`, `vehicleId`, `reference`, `slug`, `startDate`, `endDate`, `customerType` et `additionalInformation` selon le contexte. Les dates sont civiles, au format `YYYY-MM-DD`. La date de départ est comparée à aujourd’hui dans le fuseau Europe/Paris. Lorsqu’une durée minimale est renseignée, le nombre de jours calendaires est calculé en incluant les deux dates. Le serveur devra retrouver les modalités et revalider la demande. L’accusé d’envoi confirme la transmission du message. La disponibilité reste à confirmer par CAM AUTO.
 

@@ -235,6 +235,7 @@
     }
   },
   "consignment": {
+    "listings": "Veículos à consignação",
     "seoTitle": "Venda à consignação de automóveis e veículos profissionais",
     "action": "Confiar o meu veículo",
     "hero": {
@@ -648,7 +649,7 @@
     "demoNotice": "Catálogo de demonstração. Os veículos, os preços e a disponibilidade são fictícios.",
     "demoShort": "Demo",
     "noMatch": "Nenhum veículo corresponde aos critérios",
-    "noStock": "De momento, não há anúncios publicados",
+    "noStock": "Em breve, teremos novos veículos disponíveis",
     "emptyDescription": "Indique-nos os seus critérios e descubra o nosso serviço de pesquisa personalizada.",
     "ctaTitle": "Não encontra o veículo que procura?",
     "error": "Não foi possível carregar o catálogo",
@@ -824,7 +825,7 @@
   },
   "rentalAvailability": {
     "title": "Veículos disponíveis para aluguer",
-    "empty": "De momento, não há anúncios de aluguer publicados",
+    "empty": "Em breve, teremos novos veículos disponíveis para aluguer",
     "details": "Para pedir informações sobre disponibilidade ou preços, indique o tipo de veículo e as datas pretendidas."
   },
   "homepage": {
